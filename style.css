@@ -1,0 +1,15 @@
+.maindiv{
+    width: 100%;
+    height: 400px;
+
+}
+ .bruh{
+    color: aqua;
+    display: flex;
+    gap: 20px;
+    background-color: black;
+ }
+ .boardi{
+    display: flex;flex-direction: column;justify-content: center; align-items: center;
+ }
+ .parent{  display: flex;flex-direction: column;justify-content: center; align-items: center;}
